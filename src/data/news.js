@@ -1,5 +1,30 @@
 const news = [
   {
+    slug: 'flaco-lopez-final-libertadores',
+    category: 'NUESTROS JUGADORES',
+    title: '"Hablaba con la pelota"',
+    subtitle: 'El camino del Flaco López, del fútbol amateur a la final de la Libertadores — Olé, 28 de noviembre de 2026',
+    image: '/images/flaco-lopez-ole.jpg',
+    thumbnail: '/images/flaco-lopez-ole.jpg',
+    date: '2026-11-28',
+    content: `
+      <p>Hay pueblos que apenas aparecen en el mapa y, sin embargo, terminan dejando su huella en el fútbol grande. San Lorenzo, en Corrientes, tiene apenas 600 habitantes. De ahí salió <strong>Juan Manuel López</strong>, el Flaco para todos, hasta para Wikipedia. Hoy, con 25 años y una temporada brillante en <strong>Palmeiras</strong>, está a las puertas de jugar la primera final de Copa Libertadores de su carrera. Y contra un rival que conoce bien: ¿es cierto que jugó en Estudiantes? Lo que sí es verídico es que pasó por un club platense en el que la rompió toda.</p>
+      <p>Los números explican parte del fenómeno: <strong>24 goles y 14 asistencias en 2026</strong>, un valor de mercado cercano a los 30 millones de euros y un lugar cada vez más importante en el gigante brasileño. Pero el camino estuvo lejos de ser sencillo. A los nueve años llegó a Independiente y una lesión de cadera estuvo cerca de alejarlo definitivamente del fútbol.</p>
+      <h3>Su refugio: El Nido</h3>
+      <p>Incluso cuando el Rojo decidió no tenerlo en cuenta, López siguió insistiendo. Vivía en La Plata y estuvo cerca de probarse en Estudiantes —finalmente no sucedió—, pero su refugio fue <strong>San Lorenzo de Villa Castells</strong>, de la Liga Amateur Platense, donde todavía recuerdan al chico tímido que hacía cosas distintas.</p>
+      <p><em>"Un chico muy tranquilo, muy educado. Hablaba con la pelota. Las cosas que le vimos hacer acá es una cosa de locos. Estuvo hasta diciembre del 2017. Después le salió la posibilidad de ir a Lanús y la rompió toda. Debutó en Primera con edad de Séptima u Octava"</em>, le contó a Olé <strong>Sebastián Giommi</strong>, presidente del club.</p>
+      <p>Por entonces jugaba de enganche, con la 10, y competía en categorías superiores porque hacía diferencias evidentes. Después llegaron Lanús, los goles y Palmeiras, que pagó cerca de 10 millones de dólares por el 70% de su ficha.</p>
+      <h3>La revancha</h3>
+      <p>Nunca fue expulsado en su carrera, jugó el Mundial con la Selección y es protagonista en Brasil. Ahora, tras perder la final de Libertadores en 2025, el correntino que salió de un pueblo de 600 habitantes buscará la revancha más importante de su carrera.</p>
+      <p><em>Siempre Cuervo.</em></p>
+      <p style="font-size:0.9em;opacity:0.75;">Fuente: <a href="https://www.ole.com.ar/futbol-internacional/libertadores/historia-flaco-juan-manuel-lopez-san-lorenzo-villa-castells-palmeiras-final-libertadores-estudiantes_0_if2UkFoI0w.html" target="_blank" rel="noopener">Olé</a> — Maxi Friggieri. Foto: Olé.</p>
+    `,
+    gallery: [
+      '/images/flaco-lopez-ole.jpg',
+      '/images/slvc-2019.dcb08635384c9881cc13.jpeg',
+    ]
+  },
+  {
     slug: 'nino-menechella',
     category: 'HISTORIA',
     title: 'Una vida de película',
